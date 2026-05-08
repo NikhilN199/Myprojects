@@ -1,0 +1,68 @@
+.Menu{
+  width: 100%;
+  height:50px;
+  background-color: aquamarine;
+}
+
+.Hero{
+  width: 100%;
+  height: 1000px;
+  background-color: blanchedalmond;
+}
+
+.Trending{
+  width: 100%;
+  height: 500px;
+  background-color:blue
+}
+
+.Reasons{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(116, 210, 176);
+}
+
+.Questions{
+  background-color: rgb(215, 205, 19);
+  padding: 10px;
+  gap: 10px;
+  display: grid;
+}
+
+.Email{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(235, 88, 54);
+}
+
+.Footer{
+  width: 100%;
+  height: 500px;
+  background-color: rgb(57, 36, 4);
+}
+
+.Card{
+  border: cadetblue solid;
+  width: fit-content;
+  padding: 10px;
+}
+
+.img{
+  width: 200px;
+}
+
+.Cardsection{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.dropdown{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(57, 56, 56);
+  color: white;
+  padding: 10px;
+}
+
+
+
